@@ -1,3 +1,12 @@
+
 <resources>
     <string name="app_name">Self promo app</string>
+    <string name="hint_contact_name">Contact Name</string>
+    <string name="hint_contact_number">Contact Number</string>
+    <string name="hint_my_display_name">My Display Name</string>
+    <string name="check_box_text_include_junior">Include \'Junior\'</string>
+    <string name="check_box_text_immediate">Immediate</string>
+    <string name="hint_available_date">Available date</string>
+    <string name="btn_text_preview_message">PREVIEW MESSAGE</string>
+    <string name="btn_text_send_message">SEND MESSAGE</string>
 </resources>

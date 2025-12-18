@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">Application d\'auto-promotion</string>
+
+    <!-- Hints -->
+    <string name="hint_contact_name">Nom du contact</string>
+    <string name="hint_contact_number">Numéro du contact</string>
+    <string name="hint_my_display_name">Mon Surnom</string>
+    <string name="hint_available_date">Date de disponibilité</string>
+
+    <!-- Checkboxes -->
+    <string name="check_box_text_include_junior">Inclure \'Junior\'</string>
+    <string name="check_box_text_immediate">Disponible immédiatement</string>
+
+    <!-- Buttons -->
+    <string name="btn_text_preview_message">APERÇU DU MESSAGE</string>
+    <string name="btn_text_send_message">ENVOYER LE MESSAGE</string>
+</resources>

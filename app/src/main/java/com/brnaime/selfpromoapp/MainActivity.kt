@@ -4,7 +4,7 @@ import android.app.DatePickerDialog
 import android.content.Intent
 import android.icu.util.Calendar
 import android.os.Bundle
-import android.widget.Toast
+import android.widget.ArrayAdapter
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -30,18 +30,24 @@ import com.brnaime.selfpromoapp.databinding.ActivityMainBinding
         binding.buttonPreview.setOnClickListener {
             onPreviewBtnClicked()
         }
+        val spinnerValues: List<String> = listOf("Student Intern","Android Engineer","Backend Engineer","DevOps Engineer")
+        val spinnerAdapter = ArrayAdapter<String>(this,android.R.layout.simple_spinner_dropdown_item,spinnerValues)
+        binding.spinnerJobTitle.adapter = spinnerAdapter
+
     }
 
     private fun onPreviewBtnClicked() {
-        val contactName = binding.editTextContactName.text.toString()
-        val contactNumber = binding.editTextContactNumber.text.toString()
-        val displayName = binding.editTextDisplayName.text.toString()
-        val includeJunior = binding.checkBoxJunior.isChecked
-        val jobTitle = binding.spinnerJobTitle.selectedItem?.toString()
-        val immediateStart =  binding.checkBoxImmediateStart.isChecked
-        val startDate = binding.editTextContactAvailabilityDate.text.toString()
-
+        val message = Message(
+            contactName = binding.editTextContactName.text.toString(),
+            contactNumber = binding.editTextContactNumber.text.toString(),
+            displayName = binding.editTextDisplayName.text.toString(),
+            includeJunior = binding.checkBoxJunior.isChecked,
+            immediateStart =  binding.checkBoxImmediateStart.isChecked,
+            jobTitle = binding.spinnerJobTitle.selectedItem?.toString(),
+            startDate = binding.editTextContactAvailabilityDate.text.toString()
+        )
         val previewMessageIntent = Intent(this, PreviewActivity::class.java)
+        previewMessageIntent.putExtra("Message",message)
         startActivity(previewMessageIntent)
     }
 
